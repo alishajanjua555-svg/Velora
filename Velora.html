@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VELORA | Modern Fashion</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="announcement">
+        FREE SHIPPING ON ORDERS OVER $100
+    </div>
+
+    <header class="header">
+        <div class="logo">VELORA<span>.</span></div>
+
+        <nav class="nav">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#collections">Collections</a>
+            <a href="#about">About</a>
+        </nav>
+
+        <div class="header-actions">
+            <button id="searchBtn" title="Search">⌕</button>
+            <button id="wishlistBtn" title="Wishlist">♡</button>
+            <button id="cartBtn" title="Shopping bag">Bag <span id="cartCount">0</span></button>
+            <button class="menu-btn" id="menuBtn">☰</button>
+        </div>
+    </header>
+
+    <div class="search-box" id="searchBox">
+        <input type="text" id="searchInput" placeholder="Search products...">
+    </div>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="hero-content">
+                <p class="eyebrow">THE NEW SEASON IS HERE</p>
+                <h1>Style that speaks.<br><em>Elegance that stays.</em></h1>
+                <p class="hero-text">
+                    Discover timeless pieces designed for the modern woman.
+                    Explore our latest collection and find your own style.
+                </p>
+                <a href="#shop" class="primary-btn">SHOP COLLECTION <span>→</span></a>
+            </div>
+            <div class="hero-image"></div>
+            <div class="hero-label">COLLECTION 2026</div>
+        </section>
+
+        <section class="categories" id="collections">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">EXPLORE OUR WORLD</p>
+                    <h2>Shop by category</h2>
+                </div>
+            </div>
+
+            <div class="category-grid">
+                <a href="#shop" class="category-card" data-category="Clothing">
+                    <div class="category-image clothing-img"></div>
+                    <div class="category-info">
+                        <h3>Clothing</h3>
+                        <span>Explore →</span>
+                    </div>
+                </a>
+
+                <a href="#shop" class="category-card" data-category="Bags">
+                    <div class="category-image bags-img"></div>
+                    <div class="category-info">
+                        <h3>Bags</h3>
+                        <span>Explore →</span>
+                    </div>
+                </a>
+
+                <a href="#shop" class="category-card" data-category="Jewelry">
+                    <div class="category-image jewelry-img"></div>
+                    <div class="category-info">
+                        <h3>Jewelry</h3>
+                        <span>Explore →</span>
+                    </div>
+                </a>
+            </div>
+        </section>
+
+        <section class="shop-section" id="shop">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">CURATED FOR YOU</p>
+                    <h2>Our best sellers</h2>
+                </div>
+                <div class="shop-controls">
+                    <select id="categoryFilter">
+                        <option value="All">All products</option>
+                        <option value="Clothing">Clothing</option>
+                        <option value="Bags">Bags</option>
+                        <option value="Jewelry">Jewelry</option>
+                    </select>
+
+                    <select id="sortFilter">
+                        <option value="default">Sort by</option>
+                        <option value="low">Price: Low to High</option>
+                        <option value="high">Price: High to Low</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="product-grid" id="productGrid"></div>
+        </section>
+
+        <section class="promo">
+            <div class="promo-image"></div>
+            <div class="promo-content">
+                <p class="eyebrow">A LITTLE SOMETHING EXTRA</p>
+                <h2>Everyday luxury.<br>Made for you.</h2>
+                <p>Elevate your everyday wardrobe with pieces that combine simplicity, quality and effortless style.</p>
+                <a href="#shop" class="primary-btn">DISCOVER MORE →</a>
+            </div>
+        </section>
+
+        <section class="about-section" id="about">
+            <p class="eyebrow">OUR PHILOSOPHY</p>
+            <h2>Less, but better.</h2>
+            <p>
+                At VELORA, we believe style is not about following every trend.
+                It is about choosing timeless pieces that make you feel confident,
+                comfortable and uniquely yourself.
+            </p>
+        </section>
+
+        <section class="newsletter">
+            <p class="eyebrow">STAY IN THE LOOP</p>
+            <h2>Something beautiful is always coming.</h2>
+            <p>Join our newsletter for new collections and exclusive offers.</p>
+            <form id="newsletterForm">
+                <input type="email" placeholder="Your email address" required>
+                <button type="submit">SUBSCRIBE →</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="logo">VELORA<span>.</span></div>
+        <p>Modern style. Timeless feeling.</p>
+        <div class="footer-links">
+            <a href="#home">Home</a>
+            <a href="#shop">Shop</a>
+            <a href="#about">About</a>
+        </div>
+        <p class="copyright">© 2026 VELORA. All rights reserved.</p>
+    </footer>
+
+    <div class="overlay" id="overlay"></div>
+
+    <aside class="cart-drawer" id="cartDrawer">
+        <div class="drawer-header">
+            <h2>Your Bag</h2>
+            <button id="closeCart">✕</button>
+        </div>
+
+        <div id="cartItems"></div>
+
+        <div class="cart-bottom">
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">$0.00</strong>
+            </div>
+            <button class="checkout-btn" id="checkoutBtn">CHECKOUT →</button>
+        </div>
+    </aside>
+
+    <aside class="wishlist-drawer" id="wishlistDrawer">
+        <div class="drawer-header">
+            <h2>Your Wishlist</h2>
+            <button id="closeWishlist">✕</button>
+        </div>
+        <div id="wishlistItems"></div>
+    </aside>
+
+    <div class="toast" id="toast"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
+</body>
+</html>
