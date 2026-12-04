@@ -8,7 +8,7 @@ const products = [
     { id: 4, name: "Modern White Dress",      category: "Clothing", price: 95,  image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=600&q=80" },
     { id: 5, name: "Chic Shoulder Bag",       category: "Bags",     price: 79,  image: "https://images.unsplash.com/photo-1590874103328-eac38a683ce7?auto=format&fit=crop&w=600&q=80" },
     { id: 6, name: "Pearl Earrings",          category: "Jewelry",  price: 35,  image: "https://images.unsplash.com/photo-1535632066927-ab7c9ab60908?auto=format&fit=crop&w=600&q=80" },
-    { id: 7, name: "Soft Knit Sweater",       category: "Clothing", price: 75,  image: "https://images.unsplash.com/photo-1576566588028-4147f3848f27?auto=format&fit=crop&w=600&q=80" },
+    { id: 7, name: "Soft Knit Sweater",       category: "Clothing", price: 75,  image: "https://images.unsplash.com/photo-1710642345627-83e8b5eb9db4?auto=format&fit=crop&w=600&q=80" },
     { id: 8, name: "Luxury Handbag",          category: "Bags",     price: 150, image: "https://images.unsplash.com/photo-1566150905458-1bf1fc113f0d?auto=format&fit=crop&w=600&q=80" }
 ];
 
